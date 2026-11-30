@@ -1,13 +1,9 @@
 # Welcome to the LINC Documentation
 
-<img
-src="./img/linc.logo.color+white.png#only-light"
-alt="linc_banner"
-class="linc-banner"/>
-<img
-src="./img/linc.logo.color+black.alpha.png#only-dark"
-alt="linc_banner"
-class="linc-banner"/>
+<div align="center" markdown>
+![linc_banner](img/linc.logo.color+white.png#only-light){ width="75%" }
+![linc_banner](img/linc.logo.color+black.alpha.png#only-dark){ width="75%" }
+</div>
 
 The center for [Large-scale Imaging of Neural Circuits (LINC)](https://connects.mgh.harvard.edu/)
  (PIs: Haber, Hillman, Yendiki) is funded by the
