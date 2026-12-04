@@ -3,7 +3,7 @@
 | Internal Identifier                                          | Published Identifier | Species |
 | ------------------------------------------------------------ | -------------------- | ------- |
 | NPBB328 (Pilot data)                                         | PH1                  | Human   |
-| I80                                                          | Ha1                  | Human   |
+| I80<br>HG9 (Hillman Lab)                                     | Ha1                  | Human   |
 | I58                                                          | Hb0                  | Human   |
 | I74                                                          | Hb1                  | Human   |
 | I71                                                          | Hb2                  | Human   |
@@ -13,7 +13,6 @@
 | EXC004                                                       | Internal only        | Human   |
 | EXC025                                                       | Internal only        | Human   |
 | S45                                                          | Internal only        | Human   |
-| HG9                                                          | Internal only        | Human   |
 | MR271 (Pilot data, Haber Lab)                                | PM1                  | Macaque |
 | MF283                                                        | M1                   | Macaque |
 | MF284                                                        | M2                   | Macaque |
