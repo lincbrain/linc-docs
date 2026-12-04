@@ -13,6 +13,7 @@
 | EXC004                                                       | Internal only        | Human   |
 | EXC025                                                       | Internal only        | Human   |
 | S45                                                          | Internal only        | Human   |
+| JL1                                                          | Internal only        | Human   |
 | MR271 (Pilot data, Haber Lab)                                | PM1                  | Macaque |
 | MF283                                                        | M1                   | Macaque |
 | MF284                                                        | M2                   | Macaque |
@@ -33,4 +34,4 @@
 | AG9-AY5d                                                     | Internal only        | Mouse   |
 | AG9AY5E                                                      | Internal only        | Mouse   |
 | AG9AY5F                                                      | Internal only        | Mouse   |
-| JL1                                                          | Internal only        | Unknown |
+| AG9-AY8                                                      | Internal only        | Unknown |
