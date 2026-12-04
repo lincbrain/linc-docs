@@ -16,8 +16,8 @@
 | MR271 (Pilot data, Haber Lab)                                | PM1                  | Macaque |
 | MF283                                                        | M1                   | Macaque |
 | MF284                                                        | M2                   | Macaque |
-| Pending                                                      | M3                   | Macaque |
-| Pending                                                      | M4                   | Macaque |
+| MF285                                                        | M3                   | Macaque |
+| MF286                                                        | M4                   | Macaque |
 | MF168                                                        | Pending              | Macaque |
 | MN131 (DANDI)<br>MN131 C-18 (Haber Lab)<br>CB1-SH2a (Wu Lab) | Internal only        | Macaque |
 | MF282 (DANDI, Haber Lab)<br>CB1-SH3c (Wu Lab)                | Internal only        | Macaque |
