@@ -34,3 +34,4 @@
 | AG9-AY5d                                                     | Internal only        | Mouse   |
 | AG9AY5E                                                      | Internal only        | Mouse   |
 | AG9AY5F                                                      | Internal only        | Mouse   |
+| AG9-AY8                                                      | Internal only        | Unknown |
