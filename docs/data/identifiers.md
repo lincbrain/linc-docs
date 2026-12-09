@@ -15,10 +15,10 @@
 | S45                                                          | Internal only        | Human   |
 | JL1                                                          | Internal only        | Human   |
 | MR271 (Pilot data, Haber Lab)                                | PM1                  | Macaque |
-| MF283 (Haber Lab)<br>M2406 (Rochester)<br>19C31 (breeder)    | M1                   | Macaque |
-| MF284 (Haber Lab)<br>M2407 (Rochester)<br>19C34 (breeder)    | M2                   | Macaque |
-| MF285 (Haber Lab)<br>M2423 (Rochester)<br>20C36 (breeder)    | M3                   | Macaque |
-| MF286 (Haber Lab)<br>M2422 (Rochester)<br>20C24 (breeder)    | M4                   | Macaque |
+| MF283 (Haber Lab)<br>M2406 (University of Rochester)<br>19C31 (breeder)    | M1                   | Macaque |
+| MF284 (Haber Lab)<br>M2407 (University of Rochester)<br>19C34 (breeder)    | M2                   | Macaque |
+| MF285 (Haber Lab)<br>M2423 (University of Rochester)<br>20C36 (breeder)    | M3                   | Macaque |
+| MF286 (Haber Lab)<br>M2422 (University of Rochester)<br>20C24 (breeder)    | M4                   | Macaque |
 | MF168                                                        | Pending              | Macaque |
 | MN131 (DANDI)<br>MN131 C-18 (Haber Lab)<br>CB1-SH2a (Wu Lab) | Internal only        | Macaque |
 | MF282 (DANDI, Haber Lab)<br>CB1-SH3c (Wu Lab)                | Internal only        | Macaque |
