@@ -34,6 +34,7 @@ nav:
   - Upload data: "upload.md"
   - Dashboard: https://dashboard.lincbrain.org
   - LINC Convert: https://convert.lincbrain.org
+  - NIfTI-Zarr: https://nifti-zarr.lincbrain.org
   - OpticStream: https://opticstream.lincbrain.org
   - Microstructure.jl: https://tinggong.github.io/Microstructure.jl/stable/
   - Visualize data in Neuroglancer: "neuroglancer.md"
